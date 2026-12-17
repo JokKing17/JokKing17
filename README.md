@@ -1,148 +1,73 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a2a6c,100:1f6feb&height=220&section=header&text=Hafiz%20Saljok%20Tanveer&fontColor=ffffff&fontSize=50&fontAlignY=36&animation=fadeIn" width="100%" alt="Hafiz Saljok Tanveer">
+<img src="assets/ui/header.svg" width="100%" alt="Hafiz Saljok Tanveer, Full-Stack AI Engineer, open to work">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&height=40&lines=Full-Stack+AI+Engineer;Forward+Deployed+AI+Engineer;RAG+%26+Multi-Agent+Systems;Flutter+%C2%B7+Next.js+%C2%B7+FastAPI" alt="Full-Stack AI Engineer">
+<br><br>
 
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saljok-tanveer-8208aa249)
-[![Portfolio](https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jok-portfolio.vercel.app)
-
-<br>
-
-**[About](#about)** · **[Stack](#tech-stack)** · **[Projects](#projects)** · **[Contact](#work-with-me)**
-
-<br>
-
-<img src="https://img.shields.io/badge/Experience-2_years_%C2%B7_10%2B_client_projects-1f6feb?style=flat-square"> <img src="https://img.shields.io/badge/1st_Place-NTU_FYP_Display_2026-d4a017?style=flat-square"> <img src="https://img.shields.io/badge/Open_to-Work-238636?style=flat-square"> <img src="https://img.shields.io/badge/Source_code-Private-8b949e?style=flat-square">
+<a href="https://jok-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/saljok-tanveer-8208aa249"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://wa.me/923177818154"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 
 </div>
 
 <br>
 
-## About
+<img src="assets/ui/section-about.svg" width="100%" alt="About">
 
-> I own the whole product, from requirements to production, and ship fast.
+Full-Stack AI Engineer based in **Faisalabad, Pakistan**, working remotely. I build **Flutter** mobile apps, **Next.js** web apps, and **Python, FastAPI, LLM, RAG and multi-agent** backends, and I own the whole product from requirements to production.
 
-Full-Stack AI Engineer based in Faisalabad, Pakistan, working remotely. I build Flutter mobile apps, Next.js web apps, and Python, FastAPI, LLM, RAG and multi-agent backends.
-
-- Delivered a complete AI laboratory management platform as sole developer for a UK-based medical laboratory company's UK and Saudi branches.
-- Built PeacePlayer, a Flutter AI app that won 1st place at NTU's Final Year Project Display 2026.
-- 2 years and 10+ client projects, working directly with clients on requirements, demos, deployment and support.
-
-Most of my source code is private, so each project page below shows the demo, the problem, the solution and how it was built.
+- 🧪 Delivered a complete AI laboratory management platform as sole developer for a UK-based medical laboratory company's UK and Saudi branches.
+- 🏆 Built PeacePlayer, a Flutter AI app that won **1st place** at NTU's Final Year Project Display 2026.
+- 🤝 2 years and 10+ client projects, working directly with clients on requirements, demos, deployment and support.
 
 <br>
 
-## Tech stack
+<img src="assets/ui/stats.svg" width="100%" alt="2+ years, 10+ client projects, 1st place NTU FYP 2026, platform serving 2 countries">
 
-<table align="center">
-<tr><td><b>AI &amp; LLM</b></td><td>LangChain · LangGraph · RAG · Multi-agent systems · Azure OpenAI · OpenAI · Groq · Vector search · LLM evaluation</td></tr>
-<tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=python,fastapi,nodejs&theme=dark" alt="Python, FastAPI, Node.js"> &nbsp;REST APIs · Auth · Web scrapers</td></tr>
-<tr><td><b>Mobile</b></td><td><img src="https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark" alt="Flutter, Dart, Firebase"> &nbsp;Android &amp; iOS</td></tr>
-<tr><td><b>Web</b></td><td><img src="https://skillicons.dev/icons?i=react,nextjs,ts,html,css&theme=dark" alt="React, Next.js, TypeScript, HTML, CSS"> &nbsp;Streamlit</td></tr>
-<tr><td><b>Data</b></td><td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase&theme=dark" alt="PostgreSQL, MySQL, MongoDB, Supabase"> &nbsp;Azure SQL · Pandas</td></tr>
-<tr><td><b>DevOps &amp; Cloud</b></td><td><img src="https://skillicons.dev/icons?i=docker,vercel,cloudflare,git,github&theme=dark" alt="Docker, Vercel, Cloudflare, Git, GitHub"> &nbsp;DigitalOcean · Cloudflare R2</td></tr>
-</table>
+<br><br>
 
-<br>
+<img src="assets/ui/section-stack.svg" width="100%" alt="Tech stack">
 
-## Projects
+<img src="assets/ui/stack.svg" width="100%" alt="AI and LLM, Backend, Mobile, Web, Data, DevOps and Cloud skills">
 
-### Featured
-
-<table>
-<tr>
-<td width="42%" valign="middle">
-<a href="projects/peaceplayer.md"><img src="assets/peaceplayer-cover.png" width="100%" alt="PeacePlayer"></a>
-</td>
-<td width="58%" valign="top">
-<h3><a href="projects/peaceplayer.md">PeacePlayer</a></h3>
-<p><b>AI mobile app (Flutter, Android &amp; iOS)</b></p>
-<p>Answers Qur'an and Hadith questions with RAG and agentic workflows, grounding every answer in retrieved sources. Led a three-person team for 1.5 years and built about 90% of it.</p>
-<p><sub><b>Stack:</b> Flutter · Dart · FastAPI · LangGraph · MongoDB Atlas Vector Search · Firebase Auth · Docker · DigitalOcean · Cloudflare R2</sub></p>
-<p><img src="https://img.shields.io/badge/1st_Place-NTU_FYP_Display_2026-d4a017?style=flat-square"> <img src="https://img.shields.io/badge/Code-Private-8b949e?style=flat-square"></p>
-<a href="projects/peaceplayer.md"><b>View project →</b></a>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td valign="top">
-<h3><a href="projects/anamed.md">Anamed Laboratory Management System</a></h3>
-<p><b>AI web app for a UK-based medical laboratory company</b></p>
-<p>Multi-country platform for the company's UK and Saudi branches, with country-specific AI agents, vendor integrations and a purchase-order workflow. Sole developer and project manager, from requirements to DevOps.</p>
-<p><sub><b>Stack:</b> Python · FastAPI · AI agents · Docker</sub></p>
-<p><img src="https://img.shields.io/badge/Status-Completed-238636?style=flat-square"> <img src="https://img.shields.io/badge/Code-Private-8b949e?style=flat-square"></p>
-<a href="projects/anamed.md"><b>View project →</b></a>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td valign="top">
-<h3><a href="projects/devos.md">DevOS</a></h3>
-<p><b>AI development operating system</b></p>
-<p>Turns an empty folder into a structured, documented AI-assisted project, with 20 skills, 4 specialised subagents, safety hooks that guard risky commands and catch secrets, and versioned templates with rollback.</p>
-<p><sub><b>Stack:</b> Node.js · TypeScript · MCP</sub></p>
-<p><img src="https://img.shields.io/badge/Status-Actively_developed-58a6ff?style=flat-square"> <img src="https://img.shields.io/badge/Code-Private-8b949e?style=flat-square"></p>
-<a href="projects/devos.md"><b>View project →</b></a>
-</td>
-</tr>
-</table>
-
-### More projects
-
-<table>
-<tr>
-<td width="20%" valign="top" align="center">
-<a href="projects/atelier.md"><b>Atelier</b></a><br>
-<sub>AI business management web app</sub><br>
-<img src="https://img.shields.io/badge/Live-238636?style=flat-square"><br>
-<a href="projects/atelier.md"><sub>Open →</sub></a>
-</td>
-<td width="20%" valign="top" align="center">
-<a href="projects/estore.md"><b>eStore</b></a><br>
-<sub>Multi-store SaaS e-commerce</sub><br>
-<img src="https://img.shields.io/badge/In_development-58a6ff?style=flat-square"><br>
-<a href="projects/estore.md"><sub>Open →</sub></a>
-</td>
-<td width="20%" valign="top" align="center">
-<a href="projects/ums-platform.md"><b>UMS Platform</b></a><br>
-<sub>Details coming soon</sub><br>
-<img src="https://img.shields.io/badge/Private-8b949e?style=flat-square"><br>
-<a href="projects/ums-platform.md"><sub>Open →</sub></a>
-</td>
-<td width="20%" valign="top" align="center">
-<a href="projects/dairy-farm.md"><b>Dairy Farm</b></a><br>
-<sub>Dairy farm management system</sub><br>
-<img src="https://img.shields.io/badge/Private-8b949e?style=flat-square"><br>
-<a href="projects/dairy-farm.md"><sub>Open →</sub></a>
-</td>
-<td width="20%" valign="top" align="center">
-<a href="projects/portfolio-website.md"><b>Portfolio Website</b></a><br>
-<sub>My personal portfolio site</sub><br>
-<img src="https://img.shields.io/badge/Live-238636?style=flat-square"><br>
-<a href="projects/portfolio-website.md"><sub>Open →</sub></a>
-</td>
-</tr>
-</table>
+<p align="center"><img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,flutter,dart,firebase,react,nextjs,ts,postgres,mongodb,supabase,docker,vercel,cloudflare,git&perline=16&theme=dark" alt="Skill icons"></p>
 
 <br>
 
-## Work with me
+<img src="assets/ui/section-featured.svg" width="100%" alt="Featured projects">
 
-Send me what you want to build or automate, and the data or tools it should use. I'll reply with a clear first step.
+<a href="projects/peaceplayer.md"><img src="assets/ui/card-peaceplayer.svg" width="100%" alt="PeacePlayer: AI-powered Islamic companion app, 1st place NTU FYP Display 2026"></a>
+
+<a href="projects/anamed.md"><img src="assets/ui/card-anamed.svg" width="100%" alt="Anamed Laboratory Management System: AI web app for a UK-based medical laboratory company"></a>
+
+<a href="projects/devos.md"><img src="assets/ui/card-devos.svg" width="100%" alt="DevOS: AI development operating system"></a>
+
+<br><br>
+
+<img src="assets/ui/section-more.svg" width="100%" alt="More projects">
+
+<p align="center">
+<a href="projects/atelier.md"><img src="assets/ui/mini-atelier.svg" width="19%" alt="Atelier"></a>
+<a href="projects/estore.md"><img src="assets/ui/mini-estore.svg" width="19%" alt="eStore"></a>
+<a href="projects/ums-platform.md"><img src="assets/ui/mini-ums.svg" width="19%" alt="UMS Platform"></a>
+<a href="projects/dairy-farm.md"><img src="assets/ui/mini-dairy.svg" width="19%" alt="Dairy Farm"></a>
+<a href="projects/portfolio-website.md"><img src="assets/ui/mini-portfolio.svg" width="19%" alt="Portfolio Website"></a>
+</p>
+
+<p align="center"><sub>Most of my source code is private. Each project page shows the demo, the problem, the solution and how it was built.</sub></p>
+
+<br>
+
+<img src="assets/ui/section-contact.svg" width="100%" alt="Work with me">
+
+<img src="assets/ui/cta.svg" width="100%" alt="Have something to build or automate? Open to work">
 
 <div align="center">
 
-[![See my portfolio](https://img.shields.io/badge/See_my_portfolio-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jok-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saljok-tanveer-8208aa249)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B92_317_7818154-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923177818154)
+<br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a2a6c,100:1f6feb&height=110&section=footer" width="100%" alt="">
+<a href="https://jok-portfolio.vercel.app"><img src="https://img.shields.io/badge/See_my_portfolio-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="See my portfolio"></a>
+<a href="https://www.linkedin.com/in/saljok-tanveer-8208aa249"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://wa.me/923177818154"><img src="https://img.shields.io/badge/WhatsApp-%2B92_317_7818154-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp +92 317 7818154"></a>
 
 </div>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="380" viewBox="0 0 1200 380">
+<style>
+@keyframes float{0%{transform:translate(0,0)}50%{transform:translate(18px,-14px)}100%{transform:translate(0,0)}}
+@keyframes float2{0%{transform:translate(0,0)}50%{transform:translate(-22px,12px)}100%{transform:translate(0,0)}}
+@keyframes shine{0%{transform:translateX(-400px)}100%{transform:translateX(1600px)}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+.o1{animation:float 9s ease-in-out infinite}.o2{animation:float2 11s ease-in-out infinite}
+.sh{animation:shine 7s linear infinite}.pu{animation:pulse 2.4s ease-in-out infinite}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#110b1f"/><stop offset="1" stop-color="#1c1236"/></linearGradient>
+<linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a371f7" stop-opacity="0.22"/><stop offset="1" stop-color="#110b1f"/></linearGradient>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#110b1f" stop-opacity="0"/><stop offset="1" stop-color="#110b1f"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#a371f7" stop-opacity="0.35"/><stop offset="1" stop-color="#a371f7" stop-opacity="0"/></radialGradient>
+<radialGradient id="cg" cx="1" cy="0" r="0.8"><stop offset="0" stop-color="#a371f7" stop-opacity="0.18"/><stop offset="1" stop-color="#a371f7" stop-opacity="0"/></radialGradient>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#ffffff" fill-opacity="0.07"/></pattern>
+<clipPath id="r"><rect width="1200" height="380" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="1200" height="380" fill="url(#bg)"/><rect width="1200" height="380" fill="url(#cg)"/>
+<rect width="440" height="380" fill="url(#pbg)"/><rect width="440" height="380" fill="url(#dots)"/><circle class="o1" cx="210" cy="190" r="170" fill="url(#glow)"/><g transform="translate(210,190)"><rect x="-120" y="-85" width="240" height="170" rx="18" fill="#0d1117" stroke="#a371f7" stroke-width="4"/>
+<circle cx="-96" cy="-62" r="6" fill="#ff7b72"/><circle cx="-76" cy="-62" r="6" fill="#d4a017"/><circle cx="-56" cy="-62" r="6" fill="#3fb950"/>
+<path d="M-90 -20 l30 24 l-30 24" fill="none" stroke="#f778ba" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="pu" x="-46" y="22" width="46" height="8" rx="4" fill="#a371f7"/>
+<rect x="-90" y="50" width="150" height="6" rx="3" fill="#30363d"/></g><rect x="360" width="80" height="380" fill="url(#fade)"/>
+<rect class="sh" x="0" y="0" width="260" height="380" fill="url(#sh)" transform="skewX(-20)"/>
+<text x="484" y="74" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, monospace" font-size="14" letter-spacing="3" fill="#a371f7">FEATURED · DEVELOPER TOOL</text><text x="484" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-weight="800" font-size="38" fill="#ffffff">DevOS</text><text x="484" y="156" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-weight="600" font-size="18" fill="#a371f7">AI development operating system</text><text x="484" y="190" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#c9d1d9">Turns an empty folder into a structured, documented AI-assisted project,</text><text x="484" y="217" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#c9d1d9">with 20 skills, 4 specialised subagents, safety hooks that catch secrets,</text><text x="484" y="244" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#c9d1d9">and versioned templates with rollback.</text><rect x="484" y="275" width="80" height="28" rx="14.0" fill="#a371f7" fill-opacity="0.14" stroke="#a371f7" stroke-opacity="0.45"/><text x="524" y="294" text-anchor="middle" font-size="14" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif">Node.js</text><rect x="572" y="275" width="102" height="28" rx="14.0" fill="#a371f7" fill-opacity="0.14" stroke="#a371f7" stroke-opacity="0.45"/><text x="623" y="294" text-anchor="middle" font-size="14" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif">TypeScript</text><rect x="682" y="275" width="60" height="28" rx="14.0" fill="#a371f7" fill-opacity="0.14" stroke="#a371f7" stroke-opacity="0.45"/><text x="711" y="294" text-anchor="middle" font-size="14" fill="#e6edf3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif">MCP</text><rect x="484" y="322" width="179" height="34" rx="17" fill="#f778ba" fill-opacity="0.18" stroke="#f778ba" stroke-opacity="0.6"/><text x="574" y="344" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#f778ba">Actively developed</text><rect x="1006" y="322" width="150" height="34" rx="17" fill="#a371f7"/><text x="1081.0" y="344" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#0d1117">View project →</text>
+</g>
+<rect x="1" y="1" width="1198" height="378" rx="25" fill="none" stroke="#a371f7" stroke-opacity="0.45" stroke-width="2"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
+<style>
+@keyframes float{0%{transform:translate(0,0)}50%{transform:translate(18px,-14px)}100%{transform:translate(0,0)}}
+@keyframes float2{0%{transform:translate(0,0)}50%{transform:translate(-22px,12px)}100%{transform:translate(0,0)}}
+@keyframes shine{0%{transform:translateX(-400px)}100%{transform:translateX(1600px)}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+.o1{animation:float 9s ease-in-out infinite}.o2{animation:float2 11s ease-in-out infinite}
+.sh{animation:shine 7s linear infinite}.pu{animation:pulse 2.4s ease-in-out infinite}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1a3a"/><stop offset="0.5" stop-color="#10204a"/><stop offset="1" stop-color="#1a1240"/></linearGradient>
+<radialGradient id="g1"><stop offset="0" stop-color="#25D366" stop-opacity="0.3"/><stop offset="1" stop-color="#25D366" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2"><stop offset="0" stop-color="#58a6ff" stop-opacity="0.4"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
+<clipPath id="r"><rect width="1200" height="230" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="1200" height="230" fill="url(#bg)"/>
+<circle class="o1" cx="1060" cy="40" r="220" fill="url(#g1)"/><circle class="o2" cx="120" cy="220" r="220" fill="url(#g2)"/>
+<text x="600.0" y="86" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-weight="800" font-size="40" fill="#ffffff">Have something to build or automate?</text>
+<text x="600.0" y="128" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#c9d1d9">Tell me what you need and the data or tools it should use.</text>
+<text x="600.0" y="158" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#c9d1d9">I'll reply with a clear first step.</text>
+<g class="pu"><circle cx="536.0" cy="194" r="6" fill="#3fb950"/></g>
+<text x="550.0" y="200" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-weight="600" font-size="16" fill="#3fb950">Open to work</text>
+</g>
+<rect x="1" y="1" width="1198" height="228" rx="25" fill="none" stroke="#30363d" stroke-width="2"/>
+</svg>
