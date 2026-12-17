@@ -141,7 +141,7 @@ Send me what you want to build or automate, and the data or tools it should use.
 
 [![See my portfolio](https://img.shields.io/badge/See_my_portfolio-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jok-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saljok-tanveer-8208aa249)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JokKing17)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B92_317_7818154-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923177818154)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a2a6c,100:1f6feb&height=110&section=footer" width="100%" alt="">
 
