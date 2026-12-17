@@ -2,7 +2,7 @@
 
 <img src="../assets/ui/hero-ums-platform.svg" width="100%" alt="UMS Platform: Details coming soon">
 
-<img src="https://img.shields.io/badge/Status-Details_coming_soon-58a6ff?style=for-the-badge"> <img src="https://img.shields.io/badge/Type-Platform-30363d?style=for-the-badge"> <img src="https://img.shields.io/badge/Code-Private-8b949e?style=for-the-badge">
+<img src="../assets/projects/ums-platform/meta.svg" width="100%" alt="Status: Details coming soon. Type: Platform. Code: private.">
 
 <a href="../README.md"><b>← Back to all projects</b></a>
 
@@ -10,19 +10,19 @@
 
 <br>
 
-## 🎬 Demo video
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-demo-light.svg"><img src="../assets/ui/section-p-demo.svg" width="100%" alt="Demo video"></picture>
 
 <p align="center"><img src="../assets/projects/ums-platform/video.svg" width="100%" alt="Demo video coming soon"></p>
 
 <br>
 
-## 🧭 Overview
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-overview-light.svg"><img src="../assets/ui/section-p-overview.svg" width="100%" alt="Overview"></picture>
 
 > Full details for this project are being added.
 
 <br>
 
-## 🖼️ Screenshots
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-shots-light.svg"><img src="../assets/ui/section-p-shots.svg" width="100%" alt="Screenshots"></picture>
 
 <table>
 <tr>

@@ -2,7 +2,7 @@
 
 <img src="../assets/ui/hero-devos.svg" width="100%" alt="DevOS: AI Development Operating System">
 
-<img src="https://img.shields.io/badge/Status-Actively_developed-a371f7?style=for-the-badge"> <img src="https://img.shields.io/badge/Type-Developer_tool-30363d?style=for-the-badge"> <img src="https://img.shields.io/badge/Code-Private-8b949e?style=for-the-badge">
+<img src="../assets/projects/devos/meta.svg" width="100%" alt="Status: Actively developed. Type: Developer tool. Code: private.">
 
 <a href="../README.md"><b>← Back to all projects</b></a>
 
@@ -10,41 +10,37 @@
 
 <br>
 
-## 🎬 Demo video
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-demo-light.svg"><img src="../assets/ui/section-p-demo.svg" width="100%" alt="Demo video"></picture>
 
 <p align="center"><img src="../assets/projects/devos/video.svg" width="100%" alt="Demo video coming soon"></p>
 
 <br>
 
-## 🧭 Overview
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-overview-light.svg"><img src="../assets/ui/section-p-overview.svg" width="100%" alt="Overview"></picture>
 
-<table>
-<tr>
-<td width="50%" valign="top"><h3>The problem</h3><p>Starting an AI-assisted project usually means setting up structure, docs, rules and tools by hand, and doing it again for every new project.</p></td>
-<td width="50%" valign="top"><h3>The solution</h3><p>A plugin that turns an empty folder into a structured, documented AI-assisted project. Each project type (web, mobile and more) brings its own connectors and skills, and asks the developer questions before it builds.</p></td>
-</tr>
-</table>
+<img src="../assets/projects/devos/overview.svg" width="100%" alt="The problem: Starting an AI-assisted project usually means setting up structure, docs, rules and tools by hand, and doing it again for every new project. The solution: A plugin that turns an empty folder into a structured, documented AI-assisted project. Each project type (web, mobile and more) brings its own connectors and skills, and asks the developer questions before it builds.">
 
 <br>
 
-## 🛠️ What I built
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-arch-light.svg"><img src="../assets/ui/section-p-arch.svg" width="100%" alt="Architecture"></picture>
 
-- 20 skills and 4 specialised subagents.
-- Safety hooks that guard risky commands and catch secrets before they leak.
-- Versioned templates with safe upgrades and rollback.
-- On-demand docs that load only when needed, to save tokens.
+<img src="../assets/projects/devos/architecture.svg" width="100%" alt="DevOS system architecture diagram">
 
 <br>
 
-## ⚙️ Tech stack
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-built-light.svg"><img src="../assets/ui/section-p-built.svg" width="100%" alt="What I built"></picture>
 
-<p><img src="https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&labelColor=161b22"> <img src="https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&labelColor=161b22"> <img src="https://img.shields.io/badge/MCP-161b22?style=for-the-badge&labelColor=161b22"></p>
-
-**Role:** Creator and sole developer
+<img src="../assets/projects/devos/built.svg" width="100%" alt="20 skills and 4 specialised subagents. Safety hooks that guard risky commands and catch secrets before they leak. Versioned templates with safe upgrades and rollback. On-demand docs that load only when needed, to save tokens.">
 
 <br>
 
-## 🖼️ Screenshots
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-stack-light.svg"><img src="../assets/ui/section-p-stack.svg" width="100%" alt="Tech stack"></picture>
+
+<img src="../assets/projects/devos/stack.svg" width="100%" alt="Tech stack: Node.js, TypeScript, MCP. Role: Creator and sole developer">
+
+<br>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-shots-light.svg"><img src="../assets/ui/section-p-shots.svg" width="100%" alt="Screenshots"></picture>
 
 <table>
 <tr>

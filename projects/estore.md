@@ -2,7 +2,7 @@
 
 <img src="../assets/ui/hero-estore.svg" width="100%" alt="eStore: Multi-Store SaaS E-commerce Platform">
 
-<img src="https://img.shields.io/badge/Status-In_development-ffa657?style=for-the-badge"> <img src="https://img.shields.io/badge/Type-SaaS_e--commerce-30363d?style=for-the-badge"> <img src="https://img.shields.io/badge/Code-Private-8b949e?style=for-the-badge">
+<img src="../assets/projects/estore/meta.svg" width="100%" alt="Status: In development. Type: SaaS e-commerce. Code: private.">
 
 <a href="../README.md"><b>← Back to all projects</b></a>
 
@@ -10,40 +10,37 @@
 
 <br>
 
-## 🎬 Demo video
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-demo-light.svg"><img src="../assets/ui/section-p-demo.svg" width="100%" alt="Demo video"></picture>
 
 <p align="center"><img src="../assets/projects/estore/video.svg" width="100%" alt="Demo video coming soon"></p>
 
 <br>
 
-## 🧭 Overview
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-overview-light.svg"><img src="../assets/ui/section-p-overview.svg" width="100%" alt="Overview"></picture>
 
-<table>
-<tr>
-<td width="50%" valign="top"><h3>The problem</h3><p>Small businesses want their own online store without building and running one from scratch.</p></td>
-<td width="50%" valign="top"><h3>The solution</h3><p>A multi-tenant SaaS platform where each business runs its own store, with its own payments, plans and an AI shopping assistant.</p></td>
-</tr>
-</table>
+<img src="../assets/projects/estore/overview.svg" width="100%" alt="The problem: Small businesses want their own online store without building and running one from scratch. The solution: A multi-tenant SaaS platform where each business runs its own store, with its own payments, plans and an AI shopping assistant.">
 
 <br>
 
-## 🛠️ What I built
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-arch-light.svg"><img src="../assets/ui/section-p-arch.svg" width="100%" alt="Architecture"></picture>
 
-- Storefront, admin, vendor and super-admin apps.
-- Per-store Stripe Connect payments, plans and multi-currency.
-- An AI shopping chatbot for customers.
+<img src="../assets/projects/estore/architecture.svg" width="100%" alt="eStore system architecture diagram">
 
 <br>
 
-## ⚙️ Tech stack
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-built-light.svg"><img src="../assets/ui/section-p-built.svg" width="100%" alt="What I built"></picture>
 
-<p><img src="https://img.shields.io/badge/React-161b22?style=for-the-badge&labelColor=161b22"> <img src="https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&labelColor=161b22"> <img src="https://img.shields.io/badge/MongoDB_Atlas-161b22?style=for-the-badge&labelColor=161b22"> <img src="https://img.shields.io/badge/Stripe_Connect-161b22?style=for-the-badge&labelColor=161b22"></p>
-
-**Role:** Full-stack developer
+<img src="../assets/projects/estore/built.svg" width="100%" alt="Storefront, admin, vendor and super-admin apps. Per-store Stripe Connect payments, plans and multi-currency. An AI shopping chatbot for customers.">
 
 <br>
 
-## 🖼️ Screenshots
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-stack-light.svg"><img src="../assets/ui/section-p-stack.svg" width="100%" alt="Tech stack"></picture>
+
+<img src="../assets/projects/estore/stack.svg" width="100%" alt="Tech stack: React, Node.js, MongoDB Atlas, Stripe Connect. Role: Full-stack developer">
+
+<br>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-shots-light.svg"><img src="../assets/ui/section-p-shots.svg" width="100%" alt="Screenshots"></picture>
 
 <table>
 <tr>

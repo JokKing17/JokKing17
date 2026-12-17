@@ -2,7 +2,7 @@
 
 <img src="../assets/ui/hero-anamed.svg" width="100%" alt="Anamed Laboratory Management System: AI web app for a UK-based medical laboratory company">
 
-<img src="https://img.shields.io/badge/Status-Completed-39c5cf?style=for-the-badge"> <img src="https://img.shields.io/badge/Type-AI_web_app-30363d?style=for-the-badge"> <img src="https://img.shields.io/badge/Code-Private-8b949e?style=for-the-badge">
+<img src="../assets/projects/anamed/meta.svg" width="100%" alt="Status: Completed. Type: AI web app. Code: private.">
 
 <a href="../README.md"><b>← Back to all projects</b></a>
 
@@ -10,42 +10,37 @@
 
 <br>
 
-## 🎬 Demo video
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-demo-light.svg"><img src="../assets/ui/section-p-demo.svg" width="100%" alt="Demo video"></picture>
 
 <p align="center"><img src="../assets/projects/anamed/video.svg" width="100%" alt="Demo video coming soon"></p>
 
 <br>
 
-## 🧭 Overview
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-overview-light.svg"><img src="../assets/ui/section-p-overview.svg" width="100%" alt="Overview"></picture>
 
-<table>
-<tr>
-<td width="50%" valign="top"><h3>The problem</h3><p>A medical laboratory company with branches in the UK and Saudi Arabia needed one platform to run lab operations across both countries and connect the vendor systems it already used.</p></td>
-<td width="50%" valign="top"><h3>The solution</h3><p>A multi-country web platform with country-specific AI agents, vendor integrations and a web user panel, delivered as a complete product to the client.</p></td>
-</tr>
-</table>
+<img src="../assets/projects/anamed/overview.svg" width="100%" alt="The problem: A medical laboratory company with branches in the UK and Saudi Arabia needed one platform to run lab operations across both countries and connect the vendor systems it already used. The solution: A multi-country web platform with country-specific AI agents, vendor integrations and a web user panel, delivered as a complete product to the client.">
 
 <br>
 
-## 🛠️ What I built
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-arch-light.svg"><img src="../assets/ui/section-p-arch.svg" width="100%" alt="Architecture"></picture>
 
-- Sole developer and project manager, owning requirements, architecture, build, testing, deployment and DevOps.
-- Designed the database schema and built the FastAPI backend and the web user panel.
-- Integrated multiple vendor systems and built country-specific AI agents.
-- After launch, shipped the purchase-order workflow that customers asked for.
-- Containerised and shipped the platform with Docker.
+<img src="../assets/projects/anamed/architecture.svg" width="100%" alt="Anamed Laboratory Management System system architecture diagram">
 
 <br>
 
-## ⚙️ Tech stack
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-built-light.svg"><img src="../assets/ui/section-p-built.svg" width="100%" alt="What I built"></picture>
 
-<p><img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&labelColor=161b22"> <img src="https://img.shields.io/badge/FastAPI-161b22?style=for-the-badge&labelColor=161b22"> <img src="https://img.shields.io/badge/AI_agents-161b22?style=for-the-badge&labelColor=161b22"> <img src="https://img.shields.io/badge/Docker-161b22?style=for-the-badge&labelColor=161b22"></p>
-
-**Role:** Sole developer and project manager (remote contract)
+<img src="../assets/projects/anamed/built.svg" width="100%" alt="Sole developer and project manager, owning requirements, architecture, build, testing, deployment and DevOps. Designed the database schema and built the FastAPI backend and the web user panel. Integrated multiple vendor systems and built country-specific AI agents. After launch, shipped the purchase-order workflow that customers asked for. Containerised and shipped the platform with Docker.">
 
 <br>
 
-## 🖼️ Screenshots
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-stack-light.svg"><img src="../assets/ui/section-p-stack.svg" width="100%" alt="Tech stack"></picture>
+
+<img src="../assets/projects/anamed/stack.svg" width="100%" alt="Tech stack: Python, FastAPI, AI agents, Docker. Role: Sole developer and project manager (remote contract)">
+
+<br>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-shots-light.svg"><img src="../assets/ui/section-p-shots.svg" width="100%" alt="Screenshots"></picture>
 
 <table>
 <tr>

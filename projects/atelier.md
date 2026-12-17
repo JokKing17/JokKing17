@@ -2,7 +2,7 @@
 
 <img src="../assets/ui/hero-atelier.svg" width="100%" alt="Atelier: AI Business Management Web App">
 
-<img src="https://img.shields.io/badge/Status-Live-f778ba?style=for-the-badge"> <img src="https://img.shields.io/badge/Type-Business_management_system-30363d?style=for-the-badge"> <img src="https://img.shields.io/badge/Code-Private-8b949e?style=for-the-badge">
+<img src="../assets/projects/atelier/meta.svg" width="100%" alt="Status: Live. Type: Business management system. Code: private.">
 
 <a href="../README.md"><b>← Back to all projects</b></a>
 
@@ -10,41 +10,37 @@
 
 <br>
 
-## 🎬 Demo video
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-demo-light.svg"><img src="../assets/ui/section-p-demo.svg" width="100%" alt="Demo video"></picture>
 
 <p align="center"><img src="../assets/projects/atelier/video.svg" width="100%" alt="Demo video coming soon"></p>
 
 <br>
 
-## 🧭 Overview
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-overview-light.svg"><img src="../assets/ui/section-p-overview.svg" width="100%" alt="Overview"></picture>
 
-<table>
-<tr>
-<td width="50%" valign="top"><h3>The problem</h3><p>A business needed one system to run orders, stock, suppliers, production and couriers, with a live view of profit.</p></td>
-<td width="50%" valign="top"><h3>The solution</h3><p>One full-stack web app for orders, inventory, suppliers, production, courier sync, payouts and live profit, with an AI chatbot inbox. Deployed for its first business client.</p></td>
-</tr>
-</table>
+<img src="../assets/projects/atelier/overview.svg" width="100%" alt="The problem: A business needed one system to run orders, stock, suppliers, production and couriers, with a live view of profit. The solution: One full-stack web app for orders, inventory, suppliers, production, courier sync, payouts and live profit, with an AI chatbot inbox. Deployed for its first business client.">
 
 <br>
 
-## 🛠️ What I built
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-arch-light.svg"><img src="../assets/ui/section-p-arch.svg" width="100%" alt="Architecture"></picture>
 
-- Order, inventory, supplier and production management in one place.
-- Courier sync, payouts and a live profit view.
-- Shopify integration and an AI chatbot inbox.
-- WhatsApp approvals and Meta Ads integration.
+<img src="../assets/projects/atelier/architecture.svg" width="100%" alt="Atelier system architecture diagram">
 
 <br>
 
-## ⚙️ Tech stack
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-built-light.svg"><img src="../assets/ui/section-p-built.svg" width="100%" alt="What I built"></picture>
 
-<p><img src="https://img.shields.io/badge/Next.js-161b22?style=for-the-badge&labelColor=161b22"> <img src="https://img.shields.io/badge/Supabase-161b22?style=for-the-badge&labelColor=161b22"> <img src="https://img.shields.io/badge/FastAPI-161b22?style=for-the-badge&labelColor=161b22"></p>
-
-**Role:** Full-stack developer
+<img src="../assets/projects/atelier/built.svg" width="100%" alt="Order, inventory, supplier and production management in one place. Courier sync, payouts and a live profit view. Shopify integration and an AI chatbot inbox. WhatsApp approvals and Meta Ads integration.">
 
 <br>
 
-## 🖼️ Screenshots
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-stack-light.svg"><img src="../assets/ui/section-p-stack.svg" width="100%" alt="Tech stack"></picture>
+
+<img src="../assets/projects/atelier/stack.svg" width="100%" alt="Tech stack: Next.js, Supabase, FastAPI. Role: Full-stack developer">
+
+<br>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-shots-light.svg"><img src="../assets/ui/section-p-shots.svg" width="100%" alt="Screenshots"></picture>
 
 <table>
 <tr>

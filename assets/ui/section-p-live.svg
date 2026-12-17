@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92">
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset="0.35" stop-color="#58a6ff" stop-opacity="0.35"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></linearGradient></defs>
+<rect x="0" y="22" width="6" height="40" rx="3" fill="#58a6ff"/>
+<text x="24" y="52" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-weight="800" font-size="34" fill="#e6edf3">Live site</text>
+<text x="187" y="51" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, monospace" font-size="15" fill="#7d8590">// open it</text>
+<rect x="0" y="80" width="1200" height="2" fill="url(#l)"/>
+</svg>
