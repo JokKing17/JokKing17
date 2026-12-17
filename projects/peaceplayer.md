@@ -4,9 +4,9 @@
 
 ### AI-Powered Islamic Companion
 
-![Status](https://img.shields.io/badge/Status-fill_in-58a6ff?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-1st_Place_NTU_FYP_2026-d4a017?style=for-the-badge)
 ![Code](https://img.shields.io/badge/Code-Private-8b949e?style=for-the-badge)
-![Type](https://img.shields.io/badge/Type-AI_mobile_app_RAG-238636?style=for-the-badge)
+![Type](https://img.shields.io/badge/Type-AI_mobile_app-238636?style=for-the-badge)
 
 [Back to all projects](../README.md)
 
@@ -14,70 +14,47 @@
 
 ---
 
-## Demo video
-
 <div align="center">
 
-[![Watch the demo](https://placehold.co/960x540/0d1117/58a6ff?text=Demo+video+coming+soon)](YOUR-VIDEO-LINK)
+<img src="../assets/peaceplayer-cover.png" width="100%" alt="PeacePlayer">
 
 </div>
 
 ---
 
-## Project timeline
+## Demo
 
-| | |
-|---|---|
-| **Started** | [start date] |
-| **Finished** | [end date] |
-| **Launch** | [launch date, or planned future date] |
-| **Status** | [In progress / Completed / Launching soon / Live] |
-| **Role** | Full Stack AI Engineer |
+> The demo video and screenshots for this project are being added. The source code is private, so this page shows what the project does and how it was built.
 
 ---
 
 ## Overview
 
-**Problem**
-Users needed reliable, source-based Quran and Hadith guidance in one mobile app.
+**Problem**  
+People wanted reliable, source-based Qur'an and Hadith guidance in one mobile app, without answers that cannot be traced to a source.
 
-**Solution**
-Complete Quran with translations, tafsir and audio recitation, authentic Hadith on MongoDB, Peace Guider (multimodal RAG assistant with vector embeddings and source-grounded LLM answers), Islamic Tube, Quran Listening, Worship, Life Guidance, Seerah, Kids, Digital Will and Boycott Scanner, backed by Firebase Auth, Docker and an optimized FastAPI backend.
-
----
-
-## Impact
-
-- [fill in: result or number, e.g. users, time saved]
-- [fill in]
+**Solution**  
+A cross-platform Flutter app for Android and iOS that answers Qur'an and Hadith questions with RAG and agentic workflows, grounding every answer in retrieved sources. It also brings the complete Qur'an with translations, tafsir and audio recitation, authentic Hadith, Peace Guider (the AI assistant), Islamic Tube, Quran Listening, Worship, Seerah, Kids Learning, Digital Will and Boycott Scanner into one place.
 
 ---
 
-## How it was built
+## What I built
 
-**Stack:** Flutter · Python · FastAPI · LangGraph · MongoDB Atlas Vector Search · Firebase Auth · Docker
-
-1. **Plan:** [fill in: requirements and scope]
-2. **Design:** [fill in: architecture and UI]
-3. **Build:** [fill in: main implementation steps]
-4. **Ship:** [fill in: testing, deployment, launch]
+- Led a three-person team for 1.5 years and built about 90% of the app.
+- FastAPI backend, the AI and RAG pipeline, and most of the Flutter frontend.
+- Source-grounded answers using MongoDB Atlas Vector Search and LangGraph agents.
+- Docker deployment on DigitalOcean, with Firebase Auth and Cloudflare R2 storage.
+- Won 1st place at the National Textile University Final Year Project Display 2026.
 
 ---
 
-## Screenshots
+## Details
 
-<table>
-<tr>
-<td><img src="https://placehold.co/640x400/0d1117/58a6ff?text=Screenshot+1" width="100%"></td>
-<td><img src="https://placehold.co/640x400/0d1117/58a6ff?text=Screenshot+2" width="100%"></td></tr>
-<tr>
-<td><img src="https://placehold.co/640x400/0d1117/58a6ff?text=Screenshot+3" width="100%"></td>
-<td><img src="https://placehold.co/640x400/0d1117/58a6ff?text=Screenshot+4" width="100%"></td></tr>
-<tr>
-<td><img src="https://placehold.co/640x400/0d1117/58a6ff?text=Screenshot+5" width="100%"></td>
-<td><img src="https://placehold.co/640x400/0d1117/58a6ff?text=Screenshot+6" width="100%"></td>
-</tr>
-</table>
+| | |
+|---|---|
+| **Role** | Team lead and lead developer |
+| **Stack** | Flutter · Dart · Python · FastAPI · LangGraph · MongoDB Atlas Vector Search · Firebase Auth · Docker · DigitalOcean · Cloudflare R2 |
+| **Status** | 1st Place NTU FYP 2026 |
 
 ---
 

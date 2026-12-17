@@ -1,10 +1,10 @@
 <div align="center">
 
-# Atelier Clothing Management System
+# Atelier
 
-### Multi-business clothing management
+### AI Business Management Web App
 
-![Status](https://img.shields.io/badge/Status-fill_in-58a6ff?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Live-238636?style=for-the-badge)
 ![Code](https://img.shields.io/badge/Code-Private-8b949e?style=for-the-badge)
 ![Type](https://img.shields.io/badge/Type-Business_management_system-238636?style=for-the-badge)
 
@@ -14,70 +14,38 @@
 
 ---
 
-## Demo video
+## Demo
 
-<div align="center">
-
-[![Watch the demo](https://placehold.co/960x540/0d1117/58a6ff?text=Demo+video+coming+soon)](YOUR-VIDEO-LINK)
-
-</div>
-
----
-
-## Project timeline
-
-| | |
-|---|---|
-| **Started** | [start date] |
-| **Finished** | [end date] |
-| **Launch** | [launch date, or planned future date] |
-| **Status** | [In progress / Completed / Launching soon / Live] |
-| **Role** | [fill in] |
+> The demo video and screenshots for this project are being added. The source code is private, so this page shows what the project does and how it was built.
 
 ---
 
 ## Overview
 
-**Problem**
-[fill in: what the businesses needed]
+**Problem**  
+A business needed one system to run orders, stock, suppliers, production and couriers, with a live view of profit.
 
-**Solution**
-Built for Orienz and Gul-e-Ziba. [fill in: main features]
-
----
-
-## Impact
-
-- [fill in: result or number, e.g. users, time saved]
-- [fill in]
+**Solution**  
+One full-stack web app for orders, inventory, suppliers, production, courier sync, payouts and live profit, with an AI chatbot inbox. Deployed for its first business client.
 
 ---
 
-## How it was built
+## What I built
 
-**Stack:** [fill in]
-
-1. **Plan:** [fill in: requirements and scope]
-2. **Design:** [fill in: architecture and UI]
-3. **Build:** [fill in: main implementation steps]
-4. **Ship:** [fill in: testing, deployment, launch]
+- Order, inventory, supplier and production management in one place.
+- Courier sync, payouts and a live profit view.
+- Shopify integration and an AI chatbot inbox.
+- WhatsApp approvals and Meta Ads integration.
 
 ---
 
-## Screenshots
+## Details
 
-<table>
-<tr>
-<td><img src="https://placehold.co/640x400/0d1117/58a6ff?text=Screenshot+1" width="100%"></td>
-<td><img src="https://placehold.co/640x400/0d1117/58a6ff?text=Screenshot+2" width="100%"></td></tr>
-<tr>
-<td><img src="https://placehold.co/640x400/0d1117/58a6ff?text=Screenshot+3" width="100%"></td>
-<td><img src="https://placehold.co/640x400/0d1117/58a6ff?text=Screenshot+4" width="100%"></td></tr>
-<tr>
-<td><img src="https://placehold.co/640x400/0d1117/58a6ff?text=Screenshot+5" width="100%"></td>
-<td><img src="https://placehold.co/640x400/0d1117/58a6ff?text=Screenshot+6" width="100%"></td>
-</tr>
-</table>
+| | |
+|---|---|
+| **Role** | Full-stack developer |
+| **Stack** | Next.js · Supabase · FastAPI |
+| **Status** | Live |
 
 ---
 
