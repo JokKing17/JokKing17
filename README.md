@@ -54,8 +54,10 @@ Most of my source code is private, so each project page below shows the demo, th
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="42%" valign="middle">
 <a href="projects/peaceplayer.md"><img src="assets/peaceplayer-cover.png" width="100%" alt="PeacePlayer"></a>
+</td>
+<td width="58%" valign="top">
 <h3><a href="projects/peaceplayer.md">PeacePlayer</a></h3>
 <p><b>AI mobile app (Flutter, Android &amp; iOS)</b></p>
 <p>Answers Qur'an and Hadith questions with RAG and agentic workflows, grounding every answer in retrieved sources. Led a three-person team for 1.5 years and built about 90% of it.</p>
@@ -63,13 +65,31 @@ Most of my source code is private, so each project page below shows the demo, th
 <p><img src="https://img.shields.io/badge/1st_Place-NTU_FYP_Display_2026-d4a017?style=flat-square"> <img src="https://img.shields.io/badge/Code-Private-8b949e?style=flat-square"></p>
 <a href="projects/peaceplayer.md"><b>View project →</b></a>
 </td>
-<td width="50%" valign="top">
+</tr>
+</table>
+
+<table>
+<tr>
+<td valign="top">
 <h3><a href="projects/anamed.md">Anamed Laboratory Management System</a></h3>
 <p><b>AI web app for a UK-based medical laboratory company</b></p>
 <p>Multi-country platform for the company's UK and Saudi branches, with country-specific AI agents, vendor integrations and a purchase-order workflow. Sole developer and project manager, from requirements to DevOps.</p>
-<p><sub><b>Stack:</b> FastAPI · AI agents · Docker</sub></p>
+<p><sub><b>Stack:</b> Python · FastAPI · AI agents · Docker</sub></p>
 <p><img src="https://img.shields.io/badge/Status-Completed-238636?style=flat-square"> <img src="https://img.shields.io/badge/Code-Private-8b949e?style=flat-square"></p>
 <a href="projects/anamed.md"><b>View project →</b></a>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td valign="top">
+<h3><a href="projects/devos.md">DevOS</a></h3>
+<p><b>AI development operating system</b></p>
+<p>Turns an empty folder into a structured, documented AI-assisted project, with 20 skills, 4 specialised subagents, safety hooks that guard risky commands and catch secrets, and versioned templates with rollback.</p>
+<p><sub><b>Stack:</b> Node.js · TypeScript · MCP</sub></p>
+<p><img src="https://img.shields.io/badge/Status-Actively_developed-58a6ff?style=flat-square"> <img src="https://img.shields.io/badge/Code-Private-8b949e?style=flat-square"></p>
+<a href="projects/devos.md"><b>View project →</b></a>
 </td>
 </tr>
 </table>
@@ -78,48 +98,35 @@ Most of my source code is private, so each project page below shows the demo, th
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<h3><a href="projects/devos.md">DevOS</a></h3>
-<p>AI development operating system: turns an empty folder into a structured, documented AI-assisted project, with 20 skills, 4 subagents and safety hooks.</p>
-<p><sub><b>Stack:</b> Node.js · TypeScript · MCP</sub></p>
-<p><img src="https://img.shields.io/badge/Status-Actively_developed-58a6ff?style=flat-square"> <img src="https://img.shields.io/badge/Code-Private-8b949e?style=flat-square"></p>
-<a href="projects/devos.md"><b>View project →</b></a>
+<td width="20%" valign="top" align="center">
+<a href="projects/atelier.md"><b>Atelier</b></a><br>
+<sub>AI business management web app</sub><br>
+<img src="https://img.shields.io/badge/Live-238636?style=flat-square"><br>
+<a href="projects/atelier.md"><sub>Open →</sub></a>
 </td>
-<td width="50%" valign="top">
-<h3><a href="projects/atelier.md">Atelier</a></h3>
-<p>AI business management web app: orders, inventory, suppliers, production, courier sync, payouts and live profit, with an AI chatbot inbox. Deployed for its first business client.</p>
-<p><sub><b>Stack:</b> Next.js · Supabase · FastAPI</sub></p>
-<p><img src="https://img.shields.io/badge/Status-Live-238636?style=flat-square"> <img src="https://img.shields.io/badge/Code-Private-8b949e?style=flat-square"></p>
-<a href="projects/atelier.md"><b>View project →</b></a>
+<td width="20%" valign="top" align="center">
+<a href="projects/estore.md"><b>eStore</b></a><br>
+<sub>Multi-store SaaS e-commerce</sub><br>
+<img src="https://img.shields.io/badge/In_development-58a6ff?style=flat-square"><br>
+<a href="projects/estore.md"><sub>Open →</sub></a>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="projects/estore.md">eStore</a></h3>
-<p>Multi-store SaaS e-commerce platform: each business runs its own store, with storefront, admin, vendor and super-admin apps, Stripe Connect payments and an AI shopping chatbot.</p>
-<p><sub><b>Stack:</b> React · Node.js · MongoDB Atlas · Stripe Connect</sub></p>
-<p><img src="https://img.shields.io/badge/Status-In_development-58a6ff?style=flat-square"> <img src="https://img.shields.io/badge/Code-Private-8b949e?style=flat-square"></p>
-<a href="projects/estore.md"><b>View project →</b></a>
+<td width="20%" valign="top" align="center">
+<a href="projects/ums-platform.md"><b>UMS Platform</b></a><br>
+<sub>Details coming soon</sub><br>
+<img src="https://img.shields.io/badge/Private-8b949e?style=flat-square"><br>
+<a href="projects/ums-platform.md"><sub>Open →</sub></a>
 </td>
-<td width="50%" valign="top">
-<h3><a href="projects/ums-platform.md">UMS Platform</a></h3>
-<p>Details coming soon.</p>
-<p><img src="https://img.shields.io/badge/Code-Private-8b949e?style=flat-square"></p>
-<a href="projects/ums-platform.md"><b>View project →</b></a>
+<td width="20%" valign="top" align="center">
+<a href="projects/dairy-farm.md"><b>Dairy Farm</b></a><br>
+<sub>Dairy farm management system</sub><br>
+<img src="https://img.shields.io/badge/Private-8b949e?style=flat-square"><br>
+<a href="projects/dairy-farm.md"><sub>Open →</sub></a>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="projects/dairy-farm.md">Dairy Farm</a></h3>
-<p>Dairy farm management system.</p>
-<p><img src="https://img.shields.io/badge/Code-Private-8b949e?style=flat-square"></p>
-<a href="projects/dairy-farm.md"><b>View project →</b></a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="projects/portfolio-website.md">Portfolio Website</a></h3>
-<p>My personal portfolio site. <a href="https://jok-portfolio.vercel.app">Open it live</a>.</p>
-<p><img src="https://img.shields.io/badge/Code-Private-8b949e?style=flat-square"></p>
-<a href="projects/portfolio-website.md"><b>View project →</b></a>
+<td width="20%" valign="top" align="center">
+<a href="projects/portfolio-website.md"><b>Portfolio Website</b></a><br>
+<sub>My personal portfolio site</sub><br>
+<img src="https://img.shields.io/badge/Live-238636?style=flat-square"><br>
+<a href="projects/portfolio-website.md"><sub>Open →</sub></a>
 </td>
 </tr>
 </table>
@@ -132,7 +139,9 @@ Send me what you want to build or automate, and the data or tools it should use.
 
 <div align="center">
 
+[![See my portfolio](https://img.shields.io/badge/See_my_portfolio-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jok-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saljok-tanveer-8208aa249)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JokKing17)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a2a6c,100:1f6feb&height=110&section=footer" width="100%" alt="">
 
