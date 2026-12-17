@@ -62,6 +62,16 @@ Full-Stack AI Engineer based in **Faisalabad, Pakistan**, working remotely. I bu
 
 <br><br>
 
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-activity-light.svg"><img src="assets/ui/section-activity.svg" width="100%" alt="Activity"></picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/output/github-contribution-grid-snake.svg">
+  <img src="https://raw.githubusercontent.com/JokKing17/JokKing17/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated chart of my GitHub contributions">
+</picture>
+
+<br><br>
+
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-contact-light.svg"><img src="assets/ui/section-contact.svg" width="100%" alt="Work with me"></picture>
 
 <img src="assets/ui/cta.svg" width="100%" alt="Have something to build or automate? Open to work">
