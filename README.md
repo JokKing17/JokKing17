@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/ui/header.svg" width="100%" alt="Hafiz Saljok Tanveer, Full-Stack AI Engineer, open to work">
+<img src="assets/ui/header-v2.svg" width="100%" alt="Hafiz Saljok Tanveer, Full-Stack AI Engineer, open to work">
 
 <br><br>
 
