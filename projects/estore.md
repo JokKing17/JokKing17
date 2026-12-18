@@ -44,16 +44,16 @@
 
 <table>
 <tr>
-<td width="50%"><img src="../assets/projects/estore/shot-1.svg" width="100%" alt="Screenshot 1 coming soon"></td>
-<td width="50%"><img src="../assets/projects/estore/shot-2.svg" width="100%" alt="Screenshot 2 coming soon"></td>
+<td width="50%"><img src="../assets/projects/estore/screens/chat-product-search.png" width="100%" alt="Chat: the shopping assistant finds products and shows live price and stock"><br><sub>Chat: the shopping assistant finds products and shows live price and stock</sub></td>
+<td width="50%"><img src="../assets/projects/estore/screens/chat-comparison.png" width="100%" alt="Chat: side-by-side comparison table built from the customer's picks"><br><sub>Chat: side-by-side comparison table built from the customer's picks</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="../assets/projects/estore/shot-3.svg" width="100%" alt="Screenshot 3 coming soon"></td>
-<td width="50%"><img src="../assets/projects/estore/shot-4.svg" width="100%" alt="Screenshot 4 coming soon"></td>
+<td width="50%"><img src="../assets/projects/estore/screens/admin-dashboard.png" width="100%" alt="Store admin: sales, orders and a to-do list for the store owner"><br><sub>Store admin: sales, orders and a to-do list for the store owner</sub></td>
+<td width="50%"><img src="../assets/projects/estore/screens/admin-inventory.png" width="100%" alt="Store admin: stock per product with low and out-of-stock flags"><br><sub>Store admin: stock per product with low and out-of-stock flags</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="../assets/projects/estore/shot-5.svg" width="100%" alt="Screenshot 5 coming soon"></td>
-<td width="50%"><img src="../assets/projects/estore/shot-6.svg" width="100%" alt="Screenshot 6 coming soon"></td>
+<td width="50%"><img src="../assets/projects/estore/screens/vendor-payouts.png" width="100%" alt="Vendor portal: payout status for each order, with a statement download"><br><sub>Vendor portal: payout status for each order, with a statement download</sub></td>
+<td width="50%"><img src="../assets/projects/estore/screens/superadmin-stores.png" width="100%" alt="Super admin: every store with its plan, domain, status and Stripe state"><br><sub>Super admin: every store with its plan, domain, status and Stripe state</sub></td>
 </tr>
 </table>
 
