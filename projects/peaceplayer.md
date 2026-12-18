@@ -16,7 +16,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-demo-light.svg"><img src="../assets/ui/section-p-demo.svg" width="100%" alt="Demo video"></picture>
 
-<p align="center"><img src="../assets/projects/peaceplayer/video.svg" width="100%" alt="Demo video coming soon"></p>
+<p align="center"><a href="https://d2ol7oe51mr4n9.cloudfront.net/user_3MdvGLDYOKOFMcxcCTT6Mjv9BtH/e89aebc0-8b35-4dfd-a40f-f0b3980b2a38.mp4"><img src="../assets/projects/peaceplayer/demo-poster.svg" width="100%" alt="Watch the full PeacePlayer walkthrough (8:44)"></a></p>
 
 <br>
 
