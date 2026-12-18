@@ -26,16 +26,16 @@
 
 <table>
 <tr>
-<td width="50%"><img src="../assets/projects/ums-platform/shot-1.svg" width="100%" alt="Screenshot 1 coming soon"></td>
-<td width="50%"><img src="../assets/projects/ums-platform/shot-2.svg" width="100%" alt="Screenshot 2 coming soon"></td>
+<td width="50%"><img src="../assets/projects/ums-platform/screens/today-approval-queue.png" width="100%" alt="Today: one decision waiting, with the next best actions and the approval queue"><br><sub>Today: one decision waiting, with the next best actions and the approval queue</sub></td>
+<td width="50%"><img src="../assets/projects/ums-platform/screens/pipeline-job-scoring.png" width="100%" alt="Pipeline: each job scored 0-100 on client, competition, fit, economics and scope"><br><sub>Pipeline: each job scored 0-100 on client, competition, fit, economics and scope</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="../assets/projects/ums-platform/shot-3.svg" width="100%" alt="Screenshot 3 coming soon"></td>
-<td width="50%"><img src="../assets/projects/ums-platform/shot-4.svg" width="100%" alt="Screenshot 4 coming soon"></td>
+<td width="50%"><img src="../assets/projects/ums-platform/screens/proposal-lab.png" width="100%" alt="Proposal Lab: drafts checked live against a quality gate before they can be sent"><br><sub>Proposal Lab: drafts checked live against a quality gate before they can be sent</sub></td>
+<td width="50%"><img src="../assets/projects/ums-platform/screens/analytics-funnels.png" width="100%" alt="Analytics: funnels from scored to hired, by sub-niche and by score band"><br><sub>Analytics: funnels from scored to hired, by sub-niche and by score band</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="../assets/projects/ums-platform/shot-5.svg" width="100%" alt="Screenshot 5 coming soon"></td>
-<td width="50%"><img src="../assets/projects/ums-platform/shot-6.svg" width="100%" alt="Screenshot 6 coming soon"></td>
+<td width="50%"><img src="../assets/projects/ums-platform/screens/money-connects.png" width="100%" alt="Money: Connects bought and spent, cost per reply and interview, earnings"><br><sub>Money: Connects bought and spent, cost per reply and interview, earnings</sub></td>
+<td width="50%"><img src="../assets/projects/ums-platform/screens/market-research.png" width="100%" alt="Market: rates, keyword banks and what winning profiles do"><br><sub>Market: rates, keyword banks and what winning profiles do</sub></td>
 </tr>
 </table>
 
