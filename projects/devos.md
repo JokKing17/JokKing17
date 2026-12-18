@@ -44,16 +44,16 @@
 
 <table>
 <tr>
-<td width="50%"><img src="../assets/projects/devos/shot-1.svg" width="100%" alt="Screenshot 1 coming soon"></td>
-<td width="50%"><img src="../assets/projects/devos/shot-2.svg" width="100%" alt="Screenshot 2 coming soon"></td>
+<td width="50%"><img src="../assets/projects/devos/screens/four-layers.png" width="100%" alt="The four layers: Claude Code, the global setup, the DevOS plugin, and each project"><br><sub>The four layers: Claude Code, the global setup, the DevOS plugin, and each project</sub></td>
+<td width="50%"><img src="../assets/projects/devos/screens/project-lifecycle.png" width="100%" alt="A project's life: new, init, tools, sync and handoff, archive"><br><sub>A project's life: new, init, tools, sync and handoff, archive</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="../assets/projects/devos/shot-3.svg" width="100%" alt="Screenshot 3 coming soon"></td>
-<td width="50%"><img src="../assets/projects/devos/shot-4.svg" width="100%" alt="Screenshot 4 coming soon"></td>
+<td width="50%"><img src="../assets/projects/devos/screens/commands.png" width="100%" alt="The commands: what each one does, in plain words"><br><sub>The commands: what each one does, in plain words</sub></td>
+<td width="50%"><img src="../assets/projects/devos/screens/project-types.png" width="100%" alt="Project types: DevOS matches your project and brings its own tools and guidance"><br><sub>Project types: DevOS matches your project and brings its own tools and guidance</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="../assets/projects/devos/shot-5.svg" width="100%" alt="Screenshot 5 coming soon"></td>
-<td width="50%"><img src="../assets/projects/devos/shot-6.svg" width="100%" alt="Screenshot 6 coming soon"></td>
+<td width="50%"><img src="../assets/projects/devos/screens/plugin-mcp-skill.png" width="100%" alt="Skills, plugins, MCP servers, connectors and engines explained simply"><br><sub>Skills, plugins, MCP servers, connectors and engines explained simply</sub></td>
+<td width="50%"><img src="../assets/projects/devos/screens/project-folder.png" width="100%" alt="What a finished project looks like: only CLAUDE.md and STATE.md load every session"><br><sub>What a finished project looks like: only CLAUDE.md and STATE.md load every session</sub></td>
 </tr>
 </table>
 
