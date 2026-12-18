@@ -44,16 +44,16 @@
 
 <table>
 <tr>
-<td width="50%"><img src="../assets/projects/atelier/shot-1.svg" width="100%" alt="Screenshot 1 coming soon"></td>
-<td width="50%"><img src="../assets/projects/atelier/shot-2.svg" width="100%" alt="Screenshot 2 coming soon"></td>
+<td width="50%"><img src="../assets/projects/atelier/screens/today-dashboard.png" width="100%" alt="Today: live orders, sales, ad spend and low stock at a glance"><br><sub>Today: live orders, sales, ad spend and low stock at a glance</sub></td>
+<td width="50%"><img src="../assets/projects/atelier/screens/orders-board.png" width="100%" alt="Orders board: every order moves through stages, from new to delivered"><br><sub>Orders board: every order moves through stages, from new to delivered</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="../assets/projects/atelier/shot-3.svg" width="100%" alt="Screenshot 3 coming soon"></td>
-<td width="50%"><img src="../assets/projects/atelier/shot-4.svg" width="100%" alt="Screenshot 4 coming soon"></td>
+<td width="50%"><img src="../assets/projects/atelier/screens/live-profit.png" width="100%" alt="Live profit: sales less cost, delivery, tax, ads and expenses"><br><sub>Live profit: sales less cost, delivery, tax, ads and expenses</sub></td>
+<td width="50%"><img src="../assets/projects/atelier/screens/stock-by-size.png" width="100%" alt="Stock: own count per article and size, with low-stock flags"><br><sub>Stock: own count per article and size, with low-stock flags</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="../assets/projects/atelier/shot-5.svg" width="100%" alt="Screenshot 5 coming soon"></td>
-<td width="50%"><img src="../assets/projects/atelier/shot-6.svg" width="100%" alt="Screenshot 6 coming soon"></td>
+<td width="50%"><img src="../assets/projects/atelier/screens/courier-payouts.png" width="100%" alt="Courier payouts: our figure checked against the courier's settlement"><br><sub>Courier payouts: our figure checked against the courier's settlement</sub></td>
+<td width="50%"><img src="../assets/projects/atelier/screens/customer-inbox.png" width="100%" alt="Customer inbox: WhatsApp, Messenger and Instagram chats in one place"><br><sub>Customer inbox: WhatsApp, Messenger and Instagram chats in one place</sub></td>
 </tr>
 </table>
 
