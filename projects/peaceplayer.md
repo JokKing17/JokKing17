@@ -48,18 +48,75 @@
 
 <table>
 <tr>
-<td width="50%"><img src="../assets/projects/peaceplayer/shot-1.svg" width="100%" alt="Screenshot 1 coming soon"></td>
-<td width="50%"><img src="../assets/projects/peaceplayer/shot-2.svg" width="100%" alt="Screenshot 2 coming soon"></td>
+<td width="50%"><img src="../assets/projects/peaceplayer/screens/home.jpg" width="100%" alt="Home: creator of the day, prayer time, Islamic date and the module grid"><br><sub>Home: creator of the day, prayer time, Islamic date and the module grid</sub></td>
+<td width="50%"><img src="../assets/projects/peaceplayer/screens/ai-chat.jpg" width="100%" alt="AI chat: answers quote the Quran and Hadith with references"><br><sub>AI chat: answers quote the Quran and Hadith with references</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="../assets/projects/peaceplayer/shot-3.svg" width="100%" alt="Screenshot 3 coming soon"></td>
-<td width="50%"><img src="../assets/projects/peaceplayer/shot-4.svg" width="100%" alt="Screenshot 4 coming soon"></td>
+<td width="50%"><img src="../assets/projects/peaceplayer/screens/prayer-times.jpg" width="100%" alt="Prayer Times: live countdown to the next prayer and today's schedule"><br><sub>Prayer Times: live countdown to the next prayer and today's schedule</sub></td>
+<td width="50%"><img src="../assets/projects/peaceplayer/screens/qibla.jpg" width="100%" alt="Qibla: compass that tells you how far to turn"><br><sub>Qibla: compass that tells you how far to turn</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="../assets/projects/peaceplayer/shot-5.svg" width="100%" alt="Screenshot 5 coming soon"></td>
-<td width="50%"><img src="../assets/projects/peaceplayer/shot-6.svg" width="100%" alt="Screenshot 6 coming soon"></td>
+<td width="50%"><img src="../assets/projects/peaceplayer/screens/scriptures.jpg" width="100%" alt="Scriptures of Faith: Quran and the main Hadith collections"><br><sub>Scriptures of Faith: Quran and the main Hadith collections</sub></td>
+<td width="50%"><img src="../assets/projects/peaceplayer/screens/kids-prophets.jpg" width="100%" alt="Kids: prophet stories as short videos"><br><sub>Kids: prophet stories as short videos</sub></td>
 </tr>
 </table>
+
+<details>
+<summary>More screenshots</summary>
+
+<br>
+
+<table>
+<tr>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/kids-module.jpg" width="100%" alt="Kids module: stories, good words, Namaz, Urdu and quiz"><br><sub>Kids module: stories, good words, Namaz, Urdu and quiz</sub></td>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/kids-namaz.jpg" width="100%" alt="Kids: Namaz taught step by step with an animated guide"><br><sub>Kids: Namaz taught step by step with an animated guide</sub></td>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/kids-wudu.jpg" width="100%" alt="Kids: how to make wudu, one step at a time"><br><sub>Kids: how to make wudu, one step at a time</sub></td>
+</tr>
+<tr>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/kids-quiz.jpg" width="100%" alt="Kids: quiz result with the answers reviewed"><br><sub>Kids: quiz result with the answers reviewed</sub></td>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/islamic-calendar.jpg" width="100%" alt="Islamic calendar with upcoming events"><br><sub>Islamic calendar with upcoming events</sub></td>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/lineage-tree.jpg" width="100%" alt="Seerah: lineage tree of the Prophet"><br><sub>Seerah: lineage tree of the Prophet</sub></td>
+</tr>
+<tr>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/hajj-guide.jpg" width="100%" alt="Hajj guide: video series by step"><br><sub>Hajj guide: video series by step</sub></td>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/tasbeeh.jpg" width="100%" alt="Tasbeeh counter with the dhikr shown"><br><sub>Tasbeeh counter with the dhikr shown</sub></td>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/quran-listening.jpg" width="100%" alt="Quran listening: pick a surah, with a usage meter"><br><sub>Quran listening: pick a surah, with a usage meter</sub></td>
+</tr>
+<tr>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/digital-will-result.jpg" width="100%" alt="Digital Will: inheritance result with the working shown"><br><sub>Digital Will: inheritance result with the working shown</sub></td>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/subscription.jpg" width="100%" alt="Subscription: what the Pro plan adds"><br><sub>Subscription: what the Pro plan adds</sub></td>
+<td width="33%"></td>
+</tr>
+</table>
+
+<br>
+
+<b>Module banners</b>
+
+<table>
+<tr>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/peace-guider.jpg" width="100%" alt="Peace Guider: AI-powered Islamic guidance"><br><sub>Peace Guider: AI-powered Islamic guidance</sub></td>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/quran-hadith.jpg" width="100%" alt="Quran and Hadith: read, search and cite"><br><sub>Quran and Hadith: read, search and cite</sub></td>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/prayer-qibla-worship.jpg" width="100%" alt="Prayer, Qibla and Worship"><br><sub>Prayer, Qibla and Worship</sub></td>
+</tr>
+<tr>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/quran-listening-banner.jpg" width="100%" alt="Quran Listening: reciters, playlists and goals"><br><sub>Quran Listening: reciters, playlists and goals</sub></td>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/seerah-life-events.jpg" width="100%" alt="Seerah and Life Events"><br><sub>Seerah and Life Events</sub></td>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/kids-learning.jpg" width="100%" alt="Kids Learning"><br><sub>Kids Learning</sub></td>
+</tr>
+<tr>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/digital-will.jpg" width="100%" alt="Digital Will: plan, calculate and generate a PDF"><br><sub>Digital Will: plan, calculate and generate a PDF</sub></td>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/boycott-products.jpg" width="100%" alt="Boycott Products: scan and check a product"><br><sub>Boycott Products: scan and check a product</sub></td>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/creator-series.jpg" width="100%" alt="Creator Series: Islamic video creators"><br><sub>Creator Series: Islamic video creators</sub></td>
+</tr>
+<tr>
+<td width="33%"><img src="../assets/projects/peaceplayer/screens/islamic-youtube.jpg" width="100%" alt="Islamic YouTube: videos and reels"><br><sub>Islamic YouTube: videos and reels</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
+
+</details>
 
 <br>
 
