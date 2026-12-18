@@ -12,7 +12,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-p-demo-light.svg"><img src="../assets/ui/section-p-demo.svg" width="100%" alt="Demo video"></picture>
 
-<p align="center"><img src="../assets/projects/atelier/video.svg" width="100%" alt="Demo video coming soon"></p>
+<p align="center"><a href="https://d2ol7oe51mr4n9.cloudfront.net/user_3MdvGLDYOKOFMcxcCTT6Mjv9BtH/ac471a64-4276-428e-aa8a-5ba4f58d1523.mp4"><img src="../assets/projects/atelier/demo-poster.svg" width="100%" alt="Watch the full Atelier walkthrough (8:36)"></a></p>
 
 <br>
 
