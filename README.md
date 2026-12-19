@@ -45,11 +45,10 @@ Full-Stack AI Engineer based in **Faisalabad, Pakistan**, working remotely. I bu
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JokKing17/JokKing17/main/assets/ui/section-more-light.svg"><img src="assets/ui/section-more.svg" width="100%" alt="More projects"></picture>
 
 <p align="center">
-<a href="projects/atelier.md"><img src="assets/ui/mini-atelier.svg" width="19%" alt="Atelier"></a>
-<a href="projects/estore.md"><img src="assets/ui/mini-estore.svg" width="19%" alt="eStore"></a>
-<a href="projects/ums-platform.md"><img src="assets/ui/mini-ums.svg" width="19%" alt="UMS Platform"></a>
-<a href="projects/dairy-farm.md"><img src="assets/ui/mini-dairy.svg" width="19%" alt="Dairy Farm"></a>
-<a href="projects/portfolio-website.md"><img src="assets/ui/mini-portfolio.svg" width="19%" alt="Portfolio Website"></a>
+<a href="projects/atelier.md"><img src="assets/ui/mini-atelier.svg" width="24%" alt="Atelier"></a>
+<a href="projects/estore.md"><img src="assets/ui/mini-estore.svg" width="24%" alt="eStore"></a>
+<a href="projects/ums-platform.md"><img src="assets/ui/mini-ums.svg" width="24%" alt="UMS Platform"></a>
+<a href="projects/dairy-farm.md"><img src="assets/ui/mini-dairy.svg" width="24%" alt="Dairy Farm"></a>
 </p>
 
 <p align="center"><sub>Most of my source code is private. Each project page shows the demo, the problem, the solution and how it was built.</sub></p>
