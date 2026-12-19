@@ -44,16 +44,16 @@
 
 <table>
 <tr>
-<td width="50%"><img src="../assets/projects/anamed/shot-1.svg" width="100%" alt="Screenshot 1 coming soon"></td>
-<td width="50%"><img src="../assets/projects/anamed/shot-2.svg" width="100%" alt="Screenshot 2 coming soon"></td>
+<td width="50%"><img src="../assets/projects/anamed/screens/shop-home.png" width="100%" alt="Shop home: rotating product banners and the main departments"><br><sub>Shop home: rotating product banners and the main departments</sub></td>
+<td width="50%"><img src="../assets/projects/anamed/screens/catalogue.png" width="100%" alt="Catalogue: 2,416 lab equipment items with filters, model options and stock in Saudi Arabia"><br><sub>Catalogue: 2,416 lab equipment items with filters, model options and stock in Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="../assets/projects/anamed/shot-3.svg" width="100%" alt="Screenshot 3 coming soon"></td>
-<td width="50%"><img src="../assets/projects/anamed/shot-4.svg" width="100%" alt="Screenshot 4 coming soon"></td>
+<td width="50%"><img src="../assets/projects/anamed/screens/product-page.png" width="100%" alt="Product page: model picker, origin, stock, and Ask Rumi for help choosing"><br><sub>Product page: model picker, origin, stock, and Ask Rumi for help choosing</sub></td>
+<td width="50%"><img src="../assets/projects/anamed/screens/categories-brands.png" width="100%" alt="Shop sections: popular chemical categories, brand offers and featured items in stock"><br><sub>Shop sections: popular chemical categories, brand offers and featured items in stock</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="../assets/projects/anamed/shot-5.svg" width="100%" alt="Screenshot 5 coming soon"></td>
-<td width="50%"><img src="../assets/projects/anamed/shot-6.svg" width="100%" alt="Screenshot 6 coming soon"></td>
+<td width="50%"><img src="../assets/projects/anamed/screens/customer-sign-in.jpg" width="100%" alt="Customer sign-in for company accounts, over a delivery video"><br><sub>Customer sign-in for company accounts, over a delivery video</sub></td>
+<td width="50%"><img src="../assets/projects/anamed/screens/vendor-portal.jpg" width="100%" alt="Vendor portal: live order map across Saudi Arabia and vendor sign-in"><br><sub>Vendor portal: live order map across Saudi Arabia and vendor sign-in</sub></td>
 </tr>
 </table>
 
